@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOG‘LOMLIK SARI YETAKLOVCHI — Sport Aksessuarlari Onlayn Do‘koni</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Yuqori navigatsiya paneli (Sticky Navbar) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-logo" aria-label="SOG‘LOMLIK SARI YETAKLOVCHI bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+            <path d="M5 21L13 11L18 17L27 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 7H27V14" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>SOG‘LOMLIK SARI YETAKLOVCHI</strong>
+          <small>Harakat qil. Kuchli bo‘l. Sog‘lom yashagin.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#hero" class="nav-link active">Bosh sahifa</a>
+        <a href="#productsSection" class="nav-link">Mahsulotlar</a>
+        <a href="#categoriesSection" class="nav-link">Kategoriyalar</a>
+        <a href="#dealsSection" class="nav-link">Chegirmalar</a>
+        <a href="#aboutSection" class="nav-link">Biz haqimizda</a>
+        <a href="#footerSection" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Mahsulot qidirish" title="Qidiruv">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Sevimlilar ro‘yxati" title="Sevimlilar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn cart-trigger" id="openCartBtn" aria-label="Savatchani ochish" title="Savatcha">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="badge-count accent-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="icon-btn hamburger-btn" id="mobileMenuBtn" aria-label="Mobil menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tezkor qidiruv paneli -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-drawer-inner">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input type="search" id="navbarSearchInput" placeholder="Mahsulot nomi, brend yoki kategoriya bo‘yicha qidiring (masalan: Everlast, Gantel, Nike)..." autocomplete="off" />
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Qidiruvni tozalash">&times;</button>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="closeSearchBtn">Yopish</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobil menyu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#hero" class="mobile-nav-link">Bosh sahifa</a>
+      <a href="#productsSection" class="mobile-nav-link">Mahsulotlar</a>
+      <a href="#categoriesSection" class="mobile-nav-link">Kategoriyalar</a>
+      <a href="#dealsSection" class="mobile-nav-link">Chegirmalar</a>
+      <a href="#aboutSection" class="mobile-nav-link">Biz haqimizda</a>
+      <a href="#footerSection" class="mobile-nav-link">Aloqa</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          <span>Professional sport brendlari • Original sifat</span>
+        </div>
+        <h1 class="hero-title">Sog‘lomlik sari yetaklovchi</h1>
+        <p class="hero-subtitle">Sport uchun kerakli barcha jihozlar bir joyda</p>
+        <p class="hero-desc">
+          Fitness va bodibilding, boks, yugurish, velosport hamda himoya vositalari uchun
+          Nike, Adidas, Puma, Under Armour, Everlast, Venum, Reebok va Decathlon jihozlari.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#productsSection" class="btn btn-primary" id="heroShopBtn">Xarid qilish</a>
+          <a href="#categoriesSection" class="btn btn-secondary" id="heroCategoriesBtn">Kategoriyalarni ko‘rish</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-box">
+            <strong>24+</strong>
+            <span>Tanlangan sport jihozlari</span>
+          </div>
+          <div class="metric-box">
+            <strong>8+</strong>
+            <span>Jahon sport brendlari</span>
+          </div>
+          <div class="metric-box">
+            <strong>100%</strong>
+            <span>Tezkor buyurtma &amp; kafolat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-photo-main">
+          <img
+            src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSLl4yLVfjbU6AWnl_mSpB-wHAYeCh95Y28a5TnsMetxOEFNU1qD5rWEzuUgw6WxxR6LjmpNC5aFATL5Nw"
+            alt="Sport zalida mashq qilayotgan sportchi"
+            id="heroMainImage"
+          />
+          <div class="glass-stat-card">
+            <span class="glass-label">Kundalik natija</span>
+            <strong>Kuch • Chidamlilik • Balans</strong>
+          </div>
+        </div>
+        <div class="hero-photo-secondary">
+          <img
+            src="https://img.umedia.uz/wp-content/uploads/2024/08/kak-vybrat-krossovki-1838x810.jpg"
+            alt="Yugurish va mashg‘ulot krossovkalari"
+            id="heroSecondaryImage"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reklama Karuseli (5 ta banner) -->
+  <section class="carousel-section" id="promoCarouselSection" aria-label="Reklama bannerlari karuseli">
+    <div class="container">
+      <div class="carousel-wrapper" id="promoCarousel" tabindex="0">
+        <div class="carousel-track" id="carouselTrack"></div>
+
+        <button type="button" class="carousel-arrow prev" id="prevSlideBtn" aria-label="Oldingi banner">&lsaquo;</button>
+        <button type="button" class="carousel-arrow next" id="nextSlideBtn" aria-label="Keyingi banner">&rsaquo;</button>
+
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Banner indikatorlari"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kategoriyalar bo‘limi -->
+  <section class="section categories-section" id="categoriesSection">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">Kategoriyalar</span>
+          <h2>Har bir sport turi uchun maxsus yo‘nalishlar</h2>
+        </div>
+        <p class="section-sub">Kategoriyani tanlang va mos aksessuarlar katalogiga o‘ting.</p>
+      </div>
+
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Mahsulotlar Katalogi, Qidiruv, Filtr va Saralash -->
+  <section class="section products-section" id="productsSection">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">Katalog</span>
+          <h2>Professional sport mahsulotlari</h2>
+        </div>
+        <p class="section-sub" id="resultsSummary">Barcha mahsulotlar ko‘rsatilmoqda</p>
+      </div>
+
+      <!-- Qidiruv va Saralash paneli -->
+      <div class="catalog-toolbar glass-panel">
+        <div class="catalog-search-box">
+          <input type="search" id="catalogSearchInput" placeholder="Masalan: dumbbell, boks qo‘lqopi, shlem, krossovka, Venum..." />
+        </div>
+
+        <div class="catalog-sort-box">
+          <label for="sortSelect">Saralash:</label>
+          <select id="sortSelect">
+            <option value="popular">Eng mashhur mahsulotlar</option>
+            <option value="price-asc">Narxi bo‘yicha o‘sish</option>
+            <option value="price-desc">Narxi bo‘yicha kamayish</option>
+            <option value="rating-desc">Eng yuqori reyting</option>
+            <option value="newest">Eng yangi mahsulotlar</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Filtrlar paneli -->
+      <div class="filters-bar glass-panel">
+        <div class="filter-group">
+          <label for="categoryFilter">Kategoriya</label>
+          <select id="categoryFilter">
+            <option value="all">Barcha kategoriyalar</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="brandFilter">Brend</label>
+          <select id="brandFilter">
+            <option value="all">Barcha brendlar</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="maxPriceFilter">Maksimal narx: <strong id="maxPriceLabel">3 000 000 so‘m</strong></label>
+          <input type="range" id="maxPriceFilter" min="50000" max="3000000" step="25000" value="3000000" />
+        </div>
+
+        <div class="filter-group">
+          <label for="ratingFilter">Minimal reyting</label>
+          <select id="ratingFilter">
+            <option value="0">Istalgan reyting</option>
+            <option value="4.5">4.5 ★ va yuqori</option>
+            <option value="4.7">4.7 ★ va yuqori</option>
+            <option value="4.9">4.9 ★ va yuqori</option>
+          </select>
+        </div>
+
+        <div class="filter-toggles">
+          <label class="checkbox-chip">
+            <input type="checkbox" id="discountOnlyFilter" />
+            <span>Chegirmadagi mahsulotlar</span>
+          </label>
+          <label class="checkbox-chip">
+            <input type="checkbox" id="newOnlyFilter" />
+            <span>Yangi mahsulotlar</span>
+          </label>
+          <button type="button" class="btn btn-ghost btn-sm" id="resetFiltersBtn">Filtrlarni tozalash</button>
+        </div>
+      </div>
+
+      <!-- Mahsulotlar Grid -->
+      <div class="products-grid" id="productsGrid"></div>
+
+      <div class="empty-state hidden" id="emptyProductsState">
+        <h3>Mos mahsulot topilmadi</h3>
+        <p>Qidiruv so‘zini yoki filtr parametrlarini o‘zgartirib ko‘ring.</p>
+        <button type="button" class="btn btn-primary" id="emptyResetBtn">Barcha mahsulotlarni ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chegirmalar va Aksiyalar bo‘limi -->
+  <section class="section deals-section" id="dealsSection">
+    <div class="container">
+      <div class="deals-banner reveal">
+        <div class="deals-banner-content">
+          <span class="section-tag light-tag">Maxsus Aksiyalar</span>
+          <h2>30% gacha mavsumiy chegirmalar</h2>
+          <p>
+            Mashg‘ulot anjomlari, boks jihozlari, yugurish poyabzallari va himoya vositalariga
+            haqiqiy chegirma narxlarida ega bo‘ling.
+          </p>
+          <button type="button" class="btn btn-primary" id="viewDealsBtn">Aksiyadagi mahsulotlarni ko‘rish</button>
+        </div>
+        <div class="deals-mini-cards" id="dealsMiniCards"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Biz haqimizda bo‘limi -->
+  <section class="section about-section" id="aboutSection">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <span class="section-tag">Biz haqimizda</span>
+        <h2>Sportchilarni natija sari yetaklaymiz</h2>
+        <p>
+          <strong>SOG‘LOMLIK SARI YETAKLOVCHI</strong> — yangi boshlovchilar, havaskorlar va
+          professional sportchilar uchun ishonchli sport aksessuarlari platformasi. Biz har bir
+          mahsulotni qulaylik, chidamlilik va xavfsizlik mezonlari asosida tanlaymiz.
+        </p>
+        <ul class="about-list">
+          <li><strong>Original brendlar:</strong> Nike, Adidas, Puma, Under Armour, Everlast, Venum, Reebok, Decathlon.</li>
+          <li><strong>Keng tanlov:</strong> Zal, ring, yo‘l, trek va ochiq maydon uchun jihozlar.</li>
+          <li><strong>Shaffof xizmat:</strong> Aniq narxlar, batafsil tavsiflar va tezkor buyurtma jarayoni.</li>
+        </ul>
+      </div>
+      <div class="about-highlights reveal">
+        <div class="highlight-card">
+          <h3>01. Sifat nazorati</h3>
+          <p>Yuqori yuklamaga chidamli materiallar, mustahkam choklar va ergonomik shakl.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>02. Qulay tanlov</h3>
+          <p>O‘lcham, rang, brend va narx bo‘yicha tez saralash hamda batafsil ko‘rish imkoniyati.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>03. Ishonchli yetkazib berish</h3>
+          <p>O‘zbekiston bo‘ylab yetkazib berish va qulay to‘lov usullari (Demo rejim).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footerSection">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>SOG‘LOMLIK SARI YETAKLOVCHI</h3>
+        <p class="footer-slogan">“Harakat qil. Kuchli bo‘l. Sog‘lom yashagin.”</p>
+        <p class="footer-contact">
+          Manzil: Toshkent sh. &amp; Andijon vil.<br />
+          Telefon: +998 (90) 123-45-67<br />
+          Email: info@soglomliksari.uz
+        </p>
+        <div class="social-links" aria-label="Ijtimoiy tarmoqlar">
+          <button type="button" class="social-btn" data-info-modal="telegram">Telegram</button>
+          <button type="button" class="social-btn" data-info-modal="instagram">Instagram</button>
+          <button type="button" class="social-btn" data-info-modal="youtube">YouTube</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kompaniya</h4>
+        <button type="button" class="footer-link-btn" data-info-modal="about">Biz haqimizda</button>
+        <button type="button" class="footer-link-btn" data-info-modal="contact">Aloqa</button>
+        <button type="button" class="footer-link-btn" data-info-modal="delivery">Yetkazib berish</button>
+        <button type="button" class="footer-link-btn" data-info-modal="payment">To‘lov usullari</button>
+      </div>
+
+      <div class="footer-col">
+        <h4>Huquqiy va yordam</h4>
+        <button type="button" class="footer-link-btn" data-info-modal="returns">Mahsulotlarni qaytarish</button>
+        <button type="button" class="footer-link-btn" data-info-modal="privacy">Maxfiylik siyosati</button>
+        <button type="button" class="footer-link-btn" data-info-modal="terms">Foydalanish shartlari</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> SOG‘LOMLIK SARI YETAKLOVCHI. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- Savatcha Drawer / Modal -->
+  <div class="modal-backdrop" id="cartModal" aria-hidden="true">
+    <div class="modal-card cart-modal-card" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+      <div class="modal-header">
+        <h3 id="cartModalTitle">Savatcha</h3>
+        <button type="button" class="close-modal-btn" data-close-modal="cartModal" aria-label="Savatchani yopish">&times;</button>
+      </div>
+      <div class="modal-body" id="cartBody"></div>
+      <div class="modal-footer cart-footer" id="cartFooter"></div>
+    </div>
+  </div>
+
+  <!-- Sevimlilar Modal -->
+  <div class="modal-backdrop" id="wishlistModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="wishlistModalTitle">
+      <div class="modal-header">
+        <h3 id="wishlistModalTitle">Sevimli mahsulotlar</h3>
+        <button type="button" class="close-modal-btn" data-close-modal="wishlistModal" aria-label="Sevimlilar oynasini yopish">&times;</button>
+      </div>
+      <div class="modal-body" id="wishlistBody"></div>
+    </div>
+  </div>
+
+  <!-- Mahsulot tafsilotlari Modal -->
+  <div class="modal-backdrop" id="productDetailModal" aria-hidden="true">
+    <div class="modal-card detail-modal-card" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+      <div class="modal-header">
+        <h3 id="detailModalTitle">Mahsulot tafsilotlari</h3>
+        <button type="button" class="close-modal-btn" data-close-modal="productDetailModal" aria-label="Tafsilotlar oynasini yopish">&times;</button>
+      </div>
+      <div class="modal-body" id="productDetailBody"></div>
+    </div>
+  </div>
+
+  <!-- Buyurtma berish Modal -->
+  <div class="modal-backdrop" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+      <div class="modal-header">
+        <h3 id="checkoutModalTitle">Buyurtmani rasmiylashtirish (Demo)</h3>
+        <button type="button" class="close-modal-btn" data-close-modal="checkoutModal" aria-label="Buyurtma oynasini yopish">&times;</button>
+      </div>
+      <div class="modal-body" id="checkoutBody">
+        <div class="demo-notice">
+          <strong>Eslatma:</strong> Bu demo buyurtma rejimi. Haqiqiy bank kartasi yechimi amalga oshirilmaydi.
+        </div>
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="customerName">Ism va familiya *</label>
+            <input type="text" id="customerName" required placeholder="Masalan: Azizbek Karimov" />
+            <small class="error-text" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Telefon raqami *</label>
+            <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67" />
+            <small class="error-text" id="phoneError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customerRegion">Viloyat yoki shahar *</label>
+            <select id="customerRegion" required>
+              <option value="">Tanlang...</option>
+              <option value="Toshkent shahri">Toshkent shahri</option>
+              <option value="Toshkent viloyati">Toshkent viloyati</option>
+              <option value="Andijon viloyati">Andijon viloyati</option>
+              <option value="Farg‘ona viloyati">Farg‘ona viloyati</option>
+              <option value="Namangan viloyati">Namangan viloyati</option>
+              <option value="Samarqand viloyati">Samarqand viloyati</option>
+              <option value="Buxoro viloyati">Buxoro viloyati</option>
+              <option value="Xorazm viloyati">Xorazm viloyati</option>
+              <option value="Qashqadaryo viloyati">Qashqadaryo viloyati</option>
+              <option value="Surxondaryo viloyati">Surxondaryo viloyati</option>
+              <option value="Navoiy viloyati">Navoiy viloyati</option>
+              <option value="Jizzax viloyati">Jizzax viloyati</option>
+              <option value="Sirdaryo viloyati">Sirdaryo viloyati</option>
+              <option value="Qoraqalpog‘iston Respublikasi">Qoraqalpog‘iston Respublikasi</option>
+            </select>
+            <small class="error-text" id="regionError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customerAddress">Yetkazib berish manzili *</label>
+            <input type="text" id="customerAddress" required placeholder="Ko‘cha, uy, mo‘ljal" />
+            <small class="error-text" id="addressError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="paymentMethod">To‘lov usuli *</label>
+            <select id="paymentMethod" required>
+              <option value="Naqd (Yetkazib berilganda)">Naqd (Yetkazib berilganda — Demo)</option>
+              <option value="Karta orqali (Demo to‘lov)">Karta orqali (Demo to‘lov)</option>
+              <option value="Click / Payme (Demo)">Click / Payme (Demo)</option>
+            </select>
+          </div>
+
+          <div class="checkout-summary" id="checkoutSummaryBox"></div>
+
+          <button type="submit" class="btn btn-primary btn-full">Buyurtmani tasdiqlash (Demo)</button>
+        </form>
+        <div class="order-success hidden" id="orderSuccessBox"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ma'lumot / Footer Modal -->
+  <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+      <div class="modal-header">
+        <h3 id="infoModalTitle">Ma’lumot</h3>
+        <button type="button" class="close-modal-btn" data-close-modal="infoModal" aria-label="Ma’lumot oynasini yopish">&times;</button>
+      </div>
+      <div class="modal-body" id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast bildirishnomasi -->
+  <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
